@@ -1,0 +1,6 @@
+rank_bm25==0.2.2
+anthropic>=1.0.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+pytest>=8.0.0
+Pillow>=10.0

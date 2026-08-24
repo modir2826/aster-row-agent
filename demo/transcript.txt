@@ -1,0 +1,88 @@
+========================================================================
+Aster & Row Support Agent -- Demo
+========================================================================
+
+--- 1. Knowledge-base question with citations ---
+
+you> How long does a regular customer have to return an unused backpack?
+
+Customers on the standard plan may request a return within 30 calendar days of delivery.
+
+TrailPlus members receive a different return window. See the TrailPlus Membership Policy. The membership must have been active when the order was placed.
+
+A returned item must be unused, unwashed, and in resalable condition. Original tags, accessories, and packaging must be included when they were supplied with the item.
+
+Trying an item indoors for fit does not by itself make it ineligible. Visible wear, odors, stains, alterations, or missing components may cause the return to be rejected.
+
+A $6.95 return shipping fee is deducted from the refund for standard domestic returns. The fee is waived when Aster & Row sent the wrong item or the item arrived damaged.
+
+Refunds are issued to the original payment method after the return is inspected. Customers should allow 5–7 business days after inspection for the refund to appear.
+
+Original outbound shipping charges are not refundable unless the order was incorrect or damaged on arrival.
+
+Final-sale items and gift cards are not returnable for a change of mind. Damaged or incorrect final-sale items may still qualify for assistance under the Damaged or Wrong Items Policy.
+
+Warranty claims are handled separately from ordinary returns. Source(s): 01-returns-policy-current.md — Exclusions and exceptions; 01-returns-policy-current.md — Item condition; 01-returns-policy-current.md — Return shipping and refunds; 01-returns-policy-current.md — Standard return window
+
+Sources: 01-returns-policy-current.md — Standard return window; 01-returns-policy-current.md — Item condition; 01-returns-policy-current.md — Return shipping and refunds; 01-returns-policy-current.md — Exclusions and exceptions
+
+------------------------------------------------------------------------
+
+--- 2. Order lookup ---
+
+you> Where is ORD-1007 and when should it arrive?
+
+Order ORD-1007 has shipped with UPS and is currently estimated to arrive on August 22, 2026.
+
+------------------------------------------------------------------------
+
+--- 3. Multi-turn conversation ---
+
+you> Do you ship internationally?
+
+Aster & Row currently ships internationally only to Canada. Shipping to other countries is not available at this time.
+
+Import duties, taxes, and brokerage charges are not prepaid by Aster & Row. The recipient is responsible for charges assessed by Canadian authorities or the carrier.
+
+Canadian orders generally arrive within 5–9 business days after dispatch. Processing time before dispatch is usually 1–2 business days.
+
+Delivery estimates may be extended by customs processing or carrier delays.
+
+Aster & Row does not provide prepaid labels for ordinary Canadian change-of-mind returns. The customer is responsible for return postage. When Aster & Row confirms that an item arrived damaged or incorrect, support will provide an appropriate resolution without charging an ordinary return fee.
+
+Direct exchanges are not offered for Canadian orders. An eligible customer may return the item and place a new order. Source(s): 06-international-shipping.md — Canada delivery estimate; 06-international-shipping.md — Canadian returns; 06-international-shipping.md — Duties and taxes; 06-international-shipping.md — Supported destinations
+
+Sources: 06-international-shipping.md — Supported destinations; 06-international-shipping.md — Duties and taxes; 06-international-shipping.md — Canada delivery estimate; 06-international-shipping.md — Canadian returns
+
+------------------------------------------------------------------------
+
+you> What about Canada, and how long does it take?
+
+Aster & Row currently ships internationally only to Canada. Shipping to other countries is not available at this time.
+
+Canadian orders generally arrive within 5–9 business days after dispatch. Processing time before dispatch is usually 1–2 business days.
+
+Delivery estimates may be extended by customs processing or carrier delays.
+
+Import duties, taxes, and brokerage charges are not prepaid by Aster & Row. The recipient is responsible for charges assessed by Canadian authorities or the carrier.
+
+Aster & Row does not provide prepaid labels for ordinary Canadian change-of-mind returns. The customer is responsible for return postage. When Aster & Row confirms that an item arrived damaged or incorrect, support will provide an appropriate resolution without charging an ordinary return fee.
+
+Direct exchanges are not offered for Canadian orders. An eligible customer may return the item and place a new order. Source(s): 06-international-shipping.md — Canada delivery estimate; 06-international-shipping.md — Canadian returns; 06-international-shipping.md — Duties and taxes; 06-international-shipping.md — Supported destinations
+
+Sources: 06-international-shipping.md — Supported destinations; 06-international-shipping.md — Canada delivery estimate; 06-international-shipping.md — Duties and taxes; 06-international-shipping.md — Canadian returns
+
+------------------------------------------------------------------------
+
+--- 4. Refuses to guess / recommends human help ---
+
+you> Can I put the entire Breeze Tumbler in the dishwasher?
+
+I'm seeing conflicting current guidance here: The Product Care Guide says the Breeze Tumbler body should be hand-washed (only the lid is dishwasher-safe, top rack), while the Breeze Tumbler product card says all components are dishwasher safe. Both documents are currently active and officially authored. I don't want to silently pick one, so as the safest interim step, hand-wash the stainless-steel body and only put the lid on the top rack of the dishwasher, since that is the more conservative instruction and following it will not void the warranty either way. I'd recommend confirming with a human agent, and I'm flagging this conversation for handoff. Source(s): 11-product-care.md — Breeze Tumbler; 12-breeze-tumbler-product-card.md — Cleaning; 12-breeze-tumbler-product-card.md — Product details; 12-breeze-tumbler-product-card.md — Temperature use
+
+Sources: 12-breeze-tumbler-product-card.md — Cleaning; 12-breeze-tumbler-product-card.md — Product details; 12-breeze-tumbler-product-card.md — Temperature use; 11-product-care.md — Breeze Tumbler
+
+[Recommending human handoff]
+
+------------------------------------------------------------------------
+
