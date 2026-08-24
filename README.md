@@ -26,7 +26,7 @@ live version instead.*
 Requires Python 3.11+.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/aster-row-agent.git
+git clone https://github.com/modir2826/aster-row-agent.git
 cd aster-row-agent
 
 python3 -m venv .venv
